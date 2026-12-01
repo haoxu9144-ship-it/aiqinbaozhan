@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "status": "main_sent",
+  "status": "sending_document",
   "claimed_at": "2026-12-01T17:14:22+00:00",
   "content_sha256": "85eeee546ac565630fb53bd41d89b3cc74f7db6391ce1a45ac1e01a502f30678",
   "generated_at": "2026-12-01T17:12:46+00:00",
